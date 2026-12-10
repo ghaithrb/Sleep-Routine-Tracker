@@ -24,22 +24,55 @@ The Sleep, Insights, and Monitoring screens currently explain what is unavailabl
 
 ## Screenshots
 
-### iOS simulator
+The following screenshots were supplied in the `img/android/` and `img/ios/` folders. Screens show development builds; dashboard sleep values are illustrative UI only.
 
-These are real screenshots from the iPhone 17 simulator, captured during the initial UI milestone. The dashboard screenshot contains sample sleep values.
+### Android screenshots (`img/android/`)
 
-| Onboarding | Dashboard |
-|---|---|
-| ![iOS onboarding screen](screenshots/01-onboarding.png) | ![iOS dashboard screen](screenshots/02-dashboard.png) |
+**A — BlueStacks Air onboarding**
 
-### Android
+![Sleep & Routine Tracker onboarding in BlueStacks Air](img/android/A.png)
 
-Android screenshots are intentionally left for the project author to add after testing on an Android device or emulator. Put screenshots in [`screenshots/android/`](screenshots/android/) and add them to this section; no Android screenshot is claimed to exist yet.
+**B — Routines screen**
 
-To add a screenshot:
+![Routines screen supplied in the Android screenshot folder](img/android/B.png)
 
-1. Save the real device/emulator capture under `screenshots/android/`, for example `dashboard.png`.
-2. Add a Markdown image here, for example `![Android dashboard](screenshots/android/dashboard.png)`.
+> The screenshot is stored in `img/android/`, but its visible simulator frame identifies an iPhone 17 running iOS 26.5. It is shown here as supplied and should not be treated as evidence of an Android device capture.
+
+**C — Monitoring setup in BlueStacks Air**
+
+![Sleep monitoring preference and unavailable native monitoring notice in BlueStacks Air](img/android/C.png)
+
+### iOS screenshots (`img/ios/`)
+
+**Onboarding — first page**
+
+![iOS onboarding first page](img/ios/iosappopendfirstpage.png)
+
+**Sleep screen**
+
+![iOS Sleep tab](img/ios/sleeppage.png)
+
+**Routines screen**
+
+![iOS Routines tab](img/ios/routinepage.png)
+
+**Local profile**
+
+![iOS local profile screen](img/ios/userpage.png)
+
+**Monitoring setup**
+
+![iOS monitoring setup screen](img/ios/enablepage.png)
+
+**Onboarding in the iOS simulator with VS Code**
+
+![iOS simulator onboarding shown beside VS Code](img/ios/firstopenappwithvscode.png)
+
+**Dashboard in the iOS simulator with VS Code**
+
+![iOS simulator dashboard shown beside VS Code](img/ios/appwithvscode.png)
+
+For future Android captures, add genuine device or emulator screenshots to [`screenshots/android/`](screenshots/android/) and include them in this section. No placeholder image is presented as an Android screenshot.
 
 ## Implemented functionality
 
