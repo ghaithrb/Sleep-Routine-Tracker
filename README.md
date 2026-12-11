@@ -40,41 +40,45 @@ The remaining screenshots are shown smaller below.
 
 ### Android screenshots (`img/android/`)
 
-**A — BlueStacks Air onboarding**
+<table>
+  <tr>
+    <th>A — BlueStacks Air onboarding</th>
+    <th>B — Routines screen</th>
+    <th>C — BlueStacks Air monitoring setup</th>
+  </tr>
+  <tr>
+    <td><img src="img/android/A.png" alt="Sleep & Routine Tracker onboarding in BlueStacks Air" width="220"></td>
+    <td><img src="img/android/B.png" alt="Routines screen supplied in the Android screenshot folder" width="220"></td>
+    <td><img src="img/android/C.png" alt="Sleep monitoring preference and unavailable native monitoring notice in BlueStacks Air" width="220"></td>
+  </tr>
+</table>
 
-<img src="img/android/A.png" alt="Sleep & Routine Tracker onboarding in BlueStacks Air" width="280">
-
-**B — Routines screen**
-
-<img src="img/android/B.png" alt="Routines screen supplied in the Android screenshot folder" width="280">
-
-> The screenshot is stored in `img/android/`, but its visible simulator frame identifies an iPhone 17 running iOS 26.5. It is shown here as supplied and should not be treated as evidence of an Android device capture.
-
-**C — Monitoring setup in BlueStacks Air**
-
-<img src="img/android/C.png" alt="Sleep monitoring preference and unavailable native monitoring notice in BlueStacks Air" width="280">
+> Image B is stored in `img/android/`, but its visible simulator frame identifies an iPhone 17 running iOS 26.5. It is shown as supplied and is not evidence of an Android device capture.
 
 ### iOS screenshots (`img/ios/`)
 
-**Onboarding — first page**
-
-<img src="img/ios/iosappopendfirstpage.png" alt="iOS onboarding first page" width="280">
-
-**Sleep screen**
-
-<img src="img/ios/sleeppage.png" alt="iOS Sleep tab" width="280">
-
-**Routines screen**
-
-<img src="img/ios/routinepage.png" alt="iOS Routines tab" width="280">
-
-**Local profile**
-
-<img src="img/ios/userpage.png" alt="iOS local profile screen" width="280">
-
-**Monitoring setup**
-
-<img src="img/ios/enablepage.png" alt="iOS monitoring setup screen" width="280">
+<table>
+  <tr>
+    <th>Onboarding</th>
+    <th>Sleep</th>
+    <th>Routines</th>
+  </tr>
+  <tr>
+    <td><img src="img/ios/iosappopendfirstpage.png" alt="iOS onboarding first page" width="220"></td>
+    <td><img src="img/ios/sleeppage.png" alt="iOS Sleep tab" width="220"></td>
+    <td><img src="img/ios/routinepage.png" alt="iOS Routines tab" width="220"></td>
+  </tr>
+  <tr>
+    <th>Local profile</th>
+    <th>Monitoring setup</th>
+    <th></th>
+  </tr>
+  <tr>
+    <td><img src="img/ios/userpage.png" alt="iOS local profile screen" width="220"></td>
+    <td><img src="img/ios/enablepage.png" alt="iOS monitoring setup screen" width="220"></td>
+    <td></td>
+  </tr>
+</table>
 
 For future Android captures, add genuine device or emulator screenshots to [`screenshots/android/`](screenshots/android/) and include them in this section. No placeholder image is presented as an Android screenshot.
 
