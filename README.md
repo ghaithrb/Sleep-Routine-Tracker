@@ -26,51 +26,55 @@ The Sleep, Insights, and Monitoring screens currently explain what is unavailabl
 
 The following screenshots were supplied in the `img/android/` and `img/ios/` folders. Screens show development builds; dashboard sleep values are illustrative UI only.
 
+### Onboarding in the iOS simulator with VS Code
+
+<img src="img/ios/firstopenappwithvscode.png" alt="iOS simulator onboarding shown beside VS Code" width="720">
+
+### Dashboard in the iOS simulator with VS Code
+
+<img src="img/ios/appwithvscode.png" alt="iOS simulator dashboard shown beside VS Code" width="720">
+
+### Other captures
+
+The remaining screenshots are shown smaller below.
+
 ### Android screenshots (`img/android/`)
 
 **A — BlueStacks Air onboarding**
 
-![Sleep & Routine Tracker onboarding in BlueStacks Air](img/android/A.png)
+<img src="img/android/A.png" alt="Sleep & Routine Tracker onboarding in BlueStacks Air" width="280">
 
 **B — Routines screen**
 
-![Routines screen supplied in the Android screenshot folder](img/android/B.png)
+<img src="img/android/B.png" alt="Routines screen supplied in the Android screenshot folder" width="280">
 
 > The screenshot is stored in `img/android/`, but its visible simulator frame identifies an iPhone 17 running iOS 26.5. It is shown here as supplied and should not be treated as evidence of an Android device capture.
 
 **C — Monitoring setup in BlueStacks Air**
 
-![Sleep monitoring preference and unavailable native monitoring notice in BlueStacks Air](img/android/C.png)
+<img src="img/android/C.png" alt="Sleep monitoring preference and unavailable native monitoring notice in BlueStacks Air" width="280">
 
 ### iOS screenshots (`img/ios/`)
 
 **Onboarding — first page**
 
-![iOS onboarding first page](img/ios/iosappopendfirstpage.png)
+<img src="img/ios/iosappopendfirstpage.png" alt="iOS onboarding first page" width="280">
 
 **Sleep screen**
 
-![iOS Sleep tab](img/ios/sleeppage.png)
+<img src="img/ios/sleeppage.png" alt="iOS Sleep tab" width="280">
 
 **Routines screen**
 
-![iOS Routines tab](img/ios/routinepage.png)
+<img src="img/ios/routinepage.png" alt="iOS Routines tab" width="280">
 
 **Local profile**
 
-![iOS local profile screen](img/ios/userpage.png)
+<img src="img/ios/userpage.png" alt="iOS local profile screen" width="280">
 
 **Monitoring setup**
 
-![iOS monitoring setup screen](img/ios/enablepage.png)
-
-**Onboarding in the iOS simulator with VS Code**
-
-![iOS simulator onboarding shown beside VS Code](img/ios/firstopenappwithvscode.png)
-
-**Dashboard in the iOS simulator with VS Code**
-
-![iOS simulator dashboard shown beside VS Code](img/ios/appwithvscode.png)
+<img src="img/ios/enablepage.png" alt="iOS monitoring setup screen" width="280">
 
 For future Android captures, add genuine device or emulator screenshots to [`screenshots/android/`](screenshots/android/) and include them in this section. No placeholder image is presented as an Android screenshot.
 
